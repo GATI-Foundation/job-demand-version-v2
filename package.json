@@ -1,0 +1,10 @@
+{
+  "name": "gati-dashboards",
+  "version": "1.0.0",
+  "description": "GATI job demand dashboard: static site on Vercel.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node scripts/build-public-data.mjs"
+  }
+}
