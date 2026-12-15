@@ -5,7 +5,7 @@ The first release covers Germany: healthcare, hospitality, construction and
 logistics, built from a one-time collection of StepStone Germany job postings.
 
 **Version 2 (beta).** This repository holds the next version of the StepStone
-dashboard for review. The current public version stays at
+dashboard for review. Live at https://job-demand-version-v2.vercel.app/germany.html The current public version stays at
 https://job-demand-dashboard.vercel.app/ (repo `GATI-Foundation/job-demand-dashboard`),
 and the Bundesagentur für Arbeit (BA) version is a separate beta
 (`GATI-Foundation/beta-job-demand-version`).
